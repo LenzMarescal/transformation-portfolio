@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11110f">
+  <title>Tous les projets — Studio créatif</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Studio créatif, accueil">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Studio créatif
+      </a>
+      <a class="availability" href="index.html">Retour à l’accueil</a>
+    </header>
+
+    <main class="projects-main">
+      <div class="projects-heading">
+        <div>
+          <p class="eyebrow">Portfolio · Tous les projets</p>
+          <h1>Les projets<span style="color: var(--accent)">.</span></h1>
+        </div>
+        <a class="project-list-button" href="index.html">← Retour au carrousel</a>
+      </div>
+      <section id="project-grid" class="project-grid" aria-label="Tous les projets">
+        <p class="project-grid-message" role="status">Chargement des projets…</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© Site réalisé par Leopold Marescal</span>
+      <a href="mailto:bonjour@studiocreatif.fr">Parlons de votre projet ↗</a>
+    </footer>
+  </div>
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <header class="dialog-header">
+      <p class="dialog-kicker">Étude de projet</p>
+      <button class="dialog-close" type="button" aria-label="Fermer la fenêtre">×</button>
+    </header>
+    <div class="dialog-content" id="dialog-content"></div>
+  </dialog>
+  <script src="projects-data.js"></script>
+  <script src="projects-grid.js"></script>
+</body>
+</html>
